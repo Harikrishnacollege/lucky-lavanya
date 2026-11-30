@@ -1,2 +1,2 @@
-export type BankQuestion = { id?: string; _id?: string; statement: string; subject: 'Physics' | 'Chemistry' | 'Mathematics'; chapter: string; difficulty: 'Easy' | 'Medium' | 'Hard'; type: string; marks: number };
+export type BankQuestion = { id?: string; _id?: string; statement: string; subject: 'Physics' | 'Chemistry' | 'Mathematics'; chapter: string; difficulty: 'Easy' | 'Medium' | 'Hard'; type: string; marks: number; negative?: number; options?: string[]; correctAnswer?: string | string[] | null; correctAnswerText?: string; answerStatus?: string; images?: {url:string;alt?:string}[] };
 export const questionBank: BankQuestion[] = [];
